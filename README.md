@@ -1,5 +1,9 @@
 # Portfolio Risk Analyzer
 
+![Tests](https://github.com/mohdamanfintech/portfolio-risk-analyzer/actions/workflows/tests.yml/badge.svg)
+![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 A Python tool that measures the risk and return of a stock portfolio from daily prices, using the same ideas used in finance courses and by portfolio managers.
 
 ## What it calculates
